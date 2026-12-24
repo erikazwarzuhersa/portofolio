@@ -2,14 +2,19 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasPortfolioTranslations;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Testimoni extends Model
 {
+    use HasPortfolioTranslations;
+
+    protected array $translatedFields = ['isi'];
+
     protected $table = 'testimoni';
 
-    protected $fillable = ['karya_id', 'nama', 'isi', 'izin_tampil'];
+    protected $fillable = ['karya_id', 'nama', 'isi', 'izin_tampil', 'isi_en'];
 
     protected function casts(): array
     {

@@ -1,0 +1,121 @@
+<?php
+
+return [
+    'validation' => [
+        'required' => 'Kolom ini wajib diisi.',
+        'string' => 'Masukkan teks yang valid.',
+        'integer' => 'Pilih layanan yang valid.',
+        'exists' => 'Layanan yang dipilih tidak tersedia.',
+        'max' => 'Isi kolom melebihi batas panjang.',
+    ],
+    'meta' => 'Portofolio Erik Azwar Zuhersa, Multimedia Creator & IT Support di Papua Barat.',
+    'nav' => [
+        'about' => 'Tentang',
+        'services' => 'Layanan',
+        'work' => 'Karya',
+        'faq' => 'FAQ',
+        'contact' => 'Hubungi',
+        'blog' => 'Blog',
+        'main' => 'Navigasi utama',
+        'menu' => 'Buka navigasi',
+        'theme' => 'Ganti tema',
+        'back' => 'Kembali ke beranda',
+    ],
+    'hero' => [
+        'location' => 'Indonesia',
+        'intro' => 'Saya Erik Azwar Zuhersa. Membantu kebutuhan multimedia, acara, website, dan dukungan IT untuk Anda.',
+        'chat' => 'Chat WhatsApp',
+        'work' => 'Lihat karya',
+        'showreel' => 'Putar showreel',
+        'close' => 'Tutup video',
+    ],
+    'about' => [
+        'kicker' => '01 / Profil',
+        'title' => 'Tentang saya',
+        'body' => 'Saya Erik Azwar Zuhersa, seorang Multimedia Creator & IT Support dengan pengalaman 4 tahun. Saya melayani kebutuhan kreatif dan teknis di area Papua Barat.',
+        'years' => '4 tahun',
+        'experience' => 'pengalaman',
+        'region' => 'Papua Barat',
+        'area' => 'area layanan',
+    ],
+    'sections' => [
+        'services' => '02 / Keahlian',
+        'services_desc' => 'Empat bidang untuk kebutuhan kreatif dan IT.',
+        'work' => '03 / Portofolio',
+        'work_title' => 'Karya pilihan',
+        'lab' => '04 / Eksplorasi',
+        'clients' => '05 / Klien',
+        'testimonials' => 'Testimoni',
+        'faq' => '06 / Informasi',
+    ],
+    'lab' => 'Ruang untuk catatan perangkat, sistem, eksperimen server, dan AI agent. Detail akan ditambahkan saat materi tersedia.',
+    'work' => [
+        'previous' => 'Gambar sebelumnya',
+        'next' => 'Gambar berikutnya',
+        'details' => 'Detail karya',
+        'description' => 'Deskripsi proyek',
+        'all' => 'Semua',
+        'filter' => 'Filter karya',
+        'empty' => 'Karya akan ditampilkan setelah ditambahkan.',
+        'back' => 'Kembali ke karya',
+        'video' => 'Lihat video',
+        'link' => 'Buka tautan',
+    ],
+    'contact' => [
+        'title' => 'Diskusikan kebutuhan Anda',
+        'body' => 'Ceritakan proyek atau kebutuhan layanan Anda melalui WhatsApp.',
+        'name' => 'Nama',
+        'contact' => 'Kontak',
+        'placeholder' => 'Email atau WhatsApp',
+        'service' => 'Layanan',
+        'choose' => 'Pilih layanan',
+        'message' => 'Pesan',
+        'send' => 'Kirim pesan',
+        'success' => 'Pesan berhasil dikirim. Terima kasih.',
+        'empty' => 'Formulir akan tersedia setelah layanan ditambahkan. Untuk saat ini, hubungi melalui WhatsApp.',
+    ],
+    'blog' => [
+        'title' => 'Blog',
+        'description' => 'Catatan dan artikel dari Erik.',
+        'empty' => 'Belum ada artikel yang terbit.',
+        'back' => 'Kembali ke blog',
+    ],
+    'defaults' => [
+        'services' => [
+            [
+                'Video & Motion Graphic',
+                'Produksi video, editing, dan animasi grafis.',
+            ],
+            [
+                'Multimedia Event',
+                'Dukungan multimedia untuk kebutuhan acara.',
+            ],
+            [
+                'Website & Server',
+                'Pembuatan website dan pengelolaan layanan server.',
+            ],
+            [
+                'Servis Laptop & Komputer',
+                'Pemeriksaan dan perbaikan perangkat komputer.',
+            ],
+        ],
+        'faq' => [
+            [
+                'Area layanan?',
+                'Indonesia. Hubungi saya untuk membahas kebutuhan di lokasi lain.',
+            ],
+            [
+                'Bagaimana cara memesan?',
+                'Kirim detail kebutuhan melalui WhatsApp.',
+            ],
+            [
+                'Berapa lama pengerjaan?',
+                'Durasi bergantung pada lingkup pekerjaan dan akan dibahas saat konsultasi.',
+            ],
+            [
+                'Apakah tersedia layanan jarak jauh?',
+                'Hubungi saya untuk menanyakan opsi sesuai jenis pekerjaan.',
+            ],
+        ],
+    ],
+];

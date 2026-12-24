@@ -2,14 +2,19 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasPortfolioTranslations;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Layanan extends Model
 {
+    use HasPortfolioTranslations;
+
+    protected array $translatedFields = ['nama', 'deskripsi'];
+
     protected $table = 'layanan';
 
-    protected $fillable = ['nama', 'deskripsi', 'urutan'];
+    protected $fillable = ['nama', 'deskripsi', 'urutan', 'nama_en', 'deskripsi_en'];
 
     protected function casts(): array
     {

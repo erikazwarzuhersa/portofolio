@@ -1,0 +1,121 @@
+<?php
+
+return [
+    'validation' => [
+        'required' => 'This field is required.',
+        'string' => 'Enter valid text.',
+        'integer' => 'Choose a valid service.',
+        'exists' => 'The selected service is unavailable.',
+        'max' => 'This field exceeds the length limit.',
+    ],
+    'meta' => 'Erik Azwar Zuhersa\'s portfolio, Multimedia Creator & IT Support in West Papua.',
+    'nav' => [
+        'about' => 'About',
+        'services' => 'Services',
+        'work' => 'Work',
+        'faq' => 'FAQ',
+        'contact' => 'Contact',
+        'blog' => 'Blog',
+        'main' => 'Main navigation',
+        'menu' => 'Open navigation',
+        'theme' => 'Change theme',
+        'back' => 'Back to home',
+    ],
+    'hero' => [
+        'location' => 'West Papua, Indonesia',
+        'intro' => 'I\'m Erik Azwar Zuhersa. I help with multimedia, events, websites, and IT support.',
+        'chat' => 'Chat on WhatsApp',
+        'work' => 'Explore work',
+        'showreel' => 'Play showreel',
+        'close' => 'Close video',
+    ],
+    'about' => [
+        'kicker' => '01 / Profile',
+        'title' => 'About me',
+        'body' => 'I\'m Erik Azwar Zuhersa, a Multimedia Creator & IT Support professional with 4 years of experience. I serve creative and technical needs across West Papua.',
+        'years' => '4 years',
+        'experience' => 'experience',
+        'region' => 'West Papua',
+        'area' => 'service area',
+    ],
+    'sections' => [
+        'services' => '02 / Expertise',
+        'services_desc' => 'Four areas of creative and IT work.',
+        'work' => '03 / Portfolio',
+        'work_title' => 'Selected work',
+        'lab' => '04 / Exploration',
+        'clients' => '05 / Clients',
+        'testimonials' => 'Testimonials',
+        'faq' => '06 / Information',
+    ],
+    'lab' => 'A place for notes on devices, systems, server experiments, and AI agents. Details will be added when available.',
+    'work' => [
+        'previous' => 'Previous image',
+        'next' => 'Next image',
+        'details' => 'Work details',
+        'description' => 'Project description',
+        'all' => 'All',
+        'filter' => 'Filter work',
+        'empty' => 'Work will appear here when added.',
+        'back' => 'Back to work',
+        'video' => 'Watch video',
+        'link' => 'Open link',
+    ],
+    'contact' => [
+        'title' => 'Discuss your needs',
+        'body' => 'Tell me about your project or service needs on WhatsApp.',
+        'name' => 'Name',
+        'contact' => 'Contact',
+        'placeholder' => 'Email or WhatsApp',
+        'service' => 'Service',
+        'choose' => 'Choose a service',
+        'message' => 'Message',
+        'send' => 'Send message',
+        'success' => 'Your message was sent. Thank you.',
+        'empty' => 'The form will be available once services are added. Please use WhatsApp for now.',
+    ],
+    'blog' => [
+        'title' => 'Blog',
+        'description' => 'Notes and articles from Erik.',
+        'empty' => 'No published articles yet.',
+        'back' => 'Back to blog',
+    ],
+    'defaults' => [
+        'services' => [
+            [
+                'Video & Motion Graphics',
+                'Video production, editing, and motion graphics.',
+            ],
+            [
+                'Multimedia Events',
+                'Multimedia support for events.',
+            ],
+            [
+                'Websites & Servers',
+                'Website development and server services.',
+            ],
+            [
+                'Laptop & Computer Repair',
+                'Computer inspection and repair.',
+            ],
+        ],
+        'faq' => [
+            [
+                'Where do you work?',
+                'West Papua. Contact me to discuss other locations.',
+            ],
+            [
+                'How do I order?',
+                'Send your requirements on WhatsApp.',
+            ],
+            [
+                'How long does it take?',
+                'Timing depends on the scope and can be discussed during consultation.',
+            ],
+            [
+                'Is remote work available?',
+                'Contact me to discuss options for your type of project.',
+            ],
+        ],
+    ],
+];

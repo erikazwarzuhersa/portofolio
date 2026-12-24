@@ -1,14 +1,45 @@
 services:
   app:
     build: .
+    image: portofolio-app:local
     working_dir: /var/www/html
+    environment:
+      QUEUE_CONNECTION: database
+      DB_QUEUE_RETRY_AFTER: 660
     volumes:
       - .:/var/www/html
+      - ./docker/php/uploads.ini:/usr/local/etc/php/conf.d/portfolio-uploads.ini:ro
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:
       db:
         condition: service_healthy
+
+  worker:
+    image: portofolio-app:local
+    pull_policy: never
+    working_dir: /var/www/html
+    command: ["php", "artisan", "queue:work", "--sleep=3", "--tries=10", "--timeout=600"]
+    environment:
+      QUEUE_CONNECTION: database
+      DB_QUEUE_RETRY_AFTER: 660
+    volumes:
+      - .:/var/www/html
+      - ./docker/php/uploads.ini:/usr/local/etc/php/conf.d/portfolio-uploads.ini:ro
+    depends_on:
+      app:
+        condition: service_started
+      translate:
+        condition: service_started
+    restart: unless-stopped
+
+  translate:
+    image: libretranslate/libretranslate:latest
+    environment:
+      LT_LOAD_ONLY: id,en
+    volumes:
+      - translation_models:/home/libretranslate/.local
+    restart: unless-stopped
 
   db:
     image: mariadb:11.4
@@ -36,3 +67,4 @@ services:
 
 volumes:
   mariadb_data:
+  translation_models:

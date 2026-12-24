@@ -1,0 +1,54 @@
+<?php
+
+namespace App\Filament\Resources\Faqs;
+
+use App\Filament\Resources\Faqs\Pages\CreateFaq;
+use App\Filament\Resources\Faqs\Pages\EditFaq;
+use App\Filament\Resources\Faqs\Pages\ListFaqs;
+use App\Models\Faq;
+use Filament\Forms\Components\Textarea;
+use Filament\Actions\EditAction;
+use Filament\Resources\Resource;
+use Filament\Schemas\Schema;
+use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Table;
+
+class FaqResource extends Resource
+{
+    protected static ?string $model = Faq::class;
+
+    protected static ?string $slug = 'faq';
+
+    protected static ?string $modelLabel = 'FAQ';
+
+    protected static ?string $pluralModelLabel = 'FAQ';
+
+    protected static ?string $recordTitleAttribute = 'pertanyaan';
+
+    public static function form(Schema $schema): Schema
+    {
+        return $schema->components([
+            Textarea::make('pertanyaan')->required(),
+            Textarea::make('jawaban')->required()->columnSpanFull(),
+        ]);
+    }
+
+    public static function table(Table $table): Table
+    {
+        return $table->columns([
+            TextColumn::make('pertanyaan')->searchable(),
+            TextColumn::make('jawaban')->limit(80),
+        ])->recordActions([
+            EditAction::make(),
+        ]);
+    }
+
+    public static function getPages(): array
+    {
+        return [
+            'index' => ListFaqs::route('/'),
+            'create' => CreateFaq::route('/create'),
+            'edit' => EditFaq::route('/{record}/edit'),
+        ];
+    }
+}

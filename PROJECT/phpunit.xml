@@ -9,6 +9,7 @@
         </testsuite>
     </testsuites>
     <php>
+        <env name="PORTFOLIO_TRANSLATION_ENABLED" value="false" force="true"/>
         <env name="APP_ENV" value="testing" force="true"/>
         <env name="DB_CONNECTION" value="sqlite" force="true"/>
         <env name="DB_DATABASE" value=":memory:" force="true"/>
