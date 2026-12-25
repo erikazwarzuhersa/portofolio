@@ -8,7 +8,7 @@ return [
         'exists' => 'Layanan yang dipilih tidak tersedia.',
         'max' => 'Isi kolom melebihi batas panjang.',
     ],
-    'meta' => 'Portofolio Erik Azwar Zuhersa, Multimedia Creator & IT Support di Papua Barat.',
+    'meta' => 'Portofolio Erik Azwar Zuhersa, Multimedia & IT Support.',
     'nav' => [
         'about' => 'Tentang',
         'services' => 'Layanan',
@@ -23,30 +23,30 @@ return [
     ],
     'hero' => [
         'location' => 'Indonesia',
-        'intro' => 'Saya Erik Azwar Zuhersa. Membantu kebutuhan multimedia, acara, website, dan dukungan IT untuk Anda.',
+        //'intro' => 'Saya Erik Azwar Zuhersa. Membantu kebutuhan multimedia, acara, website, dan dukungan IT untuk Anda.',
         'chat' => 'Chat WhatsApp',
         'work' => 'Lihat karya',
         'showreel' => 'Putar showreel',
         'close' => 'Tutup video',
     ],
     'about' => [
-        'kicker' => '01 / Profil',
+        'kicker' => 'Profil',
         'title' => 'Tentang saya',
-        'body' => 'Saya Erik Azwar Zuhersa, seorang Multimedia Creator & IT Support dengan pengalaman 4 tahun. Saya melayani kebutuhan kreatif dan teknis di area Papua Barat.',
+        'body' => 'Halo saya Erik Azwar Zuhersa, seorang anak muda yang tekun dalam bidang Multimedia & IT Support dengan pengalaman kurang lebih 4 tahun. Saya melayani kebutuhan kreatif dan teknis untuk anda.',
         'years' => '4 tahun',
         'experience' => 'pengalaman',
         'region' => 'Papua Barat',
         'area' => 'area layanan',
     ],
     'sections' => [
-        'services' => '02 / Keahlian',
+        'services' => 'Keahlian',
         'services_desc' => 'Empat bidang untuk kebutuhan kreatif dan IT.',
-        'work' => '03 / Portofolio',
+        'work' => 'Portofolio',
         'work_title' => 'Karya pilihan',
         'lab' => '04 / Eksplorasi',
-        'clients' => '05 / Klien',
+        'clients' => 'Klien',
         'testimonials' => 'Testimoni',
-        'faq' => '06 / Informasi',
+        'faq' => 'Informasi',
     ],
     'lab' => 'Ruang untuk catatan perangkat, sistem, eksperimen server, dan AI agent. Detail akan ditambahkan saat materi tersedia.',
     'work' => [
@@ -84,15 +84,15 @@ return [
         'services' => [
             [
                 'Video & Motion Graphic',
-                'Produksi video, editing, dan animasi grafis.',
+                'Produksi video, editing, dan animasi grafis untuk kebutuhan event anda.',
             ],
             [
                 'Multimedia Event',
-                'Dukungan multimedia untuk kebutuhan acara.',
+                'Mahir dalam penggunaan Software Multimedia Resolume Arena dan VMIX.',
             ],
             [
                 'Website & Server',
-                'Pembuatan website dan pengelolaan layanan server.',
+                'Pembuatan serta pemeriharaan website dan pengelolaan layanan server sesuai kebutuhan anda.',
             ],
             [
                 'Servis Laptop & Komputer',

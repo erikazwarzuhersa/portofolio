@@ -8,7 +8,7 @@ return [
         'exists' => 'The selected service is unavailable.',
         'max' => 'This field exceeds the length limit.',
     ],
-    'meta' => 'Erik Azwar Zuhersa\'s portfolio, Multimedia Creator & IT Support in West Papua.',
+    'meta' => 'Erik Azwar Zuhersa\'s portfolio, Multimedia & IT Support.',
     'nav' => [
         'about' => 'About',
         'services' => 'Services',
@@ -22,31 +22,31 @@ return [
         'back' => 'Back to home',
     ],
     'hero' => [
-        'location' => 'West Papua, Indonesia',
-        'intro' => 'I\'m Erik Azwar Zuhersa. I help with multimedia, events, websites, and IT support.',
+        'location' => 'Indonesia',
+        //'intro' => 'I\'m Erik Azwar Zuhersa. Helping with your multimedia, event, website, and IT support needs.',
         'chat' => 'Chat on WhatsApp',
         'work' => 'Explore work',
         'showreel' => 'Play showreel',
         'close' => 'Close video',
     ],
     'about' => [
-        'kicker' => '01 / Profile',
+        'kicker' => 'Profile',
         'title' => 'About me',
-        'body' => 'I\'m Erik Azwar Zuhersa, a Multimedia Creator & IT Support professional with 4 years of experience. I serve creative and technical needs across West Papua.',
+        'body' => 'Hello, I\'m Erik Azwar Zuhersa, a dedicated young professional in Multimedia & IT Support with approximately 4 years of experience. I serve creative and technical needs for you.',
         'years' => '4 years',
         'experience' => 'experience',
         'region' => 'West Papua',
         'area' => 'service area',
     ],
     'sections' => [
-        'services' => '02 / Expertise',
-        'services_desc' => 'Four areas of creative and IT work.',
-        'work' => '03 / Portfolio',
+        'services' => 'Expertise',
+        'services_desc' => 'Four areas for creative and IT needs.',
+        'work' => 'Portfolio',
         'work_title' => 'Selected work',
         'lab' => '04 / Exploration',
-        'clients' => '05 / Clients',
+        'clients' => 'Clients',
         'testimonials' => 'Testimonials',
-        'faq' => '06 / Information',
+        'faq' => 'Information',
     ],
     'lab' => 'A place for notes on devices, systems, server experiments, and AI agents. Details will be added when available.',
     'work' => [
@@ -84,15 +84,15 @@ return [
         'services' => [
             [
                 'Video & Motion Graphics',
-                'Video production, editing, and motion graphics.',
+                'Video production, editing, and motion graphics for your event needs.',
             ],
             [
-                'Multimedia Events',
-                'Multimedia support for events.',
+                'Multimedia Event',
+                'Proficient in using Multimedia Software such as Resolume Arena and vMix.',
             ],
             [
-                'Websites & Servers',
-                'Website development and server services.',
+                'Website & Server',
+                'Website development and maintenance, as well as server service management tailored to your needs.',
             ],
             [
                 'Laptop & Computer Repair',
@@ -101,20 +101,20 @@ return [
         ],
         'faq' => [
             [
-                'Where do you work?',
-                'West Papua. Contact me to discuss other locations.',
+                'Service area?',
+                'Indonesia. Contact me to discuss needs in other locations.',
             ],
             [
                 'How do I order?',
-                'Send your requirements on WhatsApp.',
+                'Send your requirement details on WhatsApp.',
             ],
             [
                 'How long does it take?',
-                'Timing depends on the scope and can be discussed during consultation.',
+                'Duration depends on the scope of work and will be discussed during consultation.',
             ],
             [
-                'Is remote work available?',
-                'Contact me to discuss options for your type of project.',
+                'Is remote service available?',
+                'Contact me to ask about options based on your type of project.',
             ],
         ],
     ],

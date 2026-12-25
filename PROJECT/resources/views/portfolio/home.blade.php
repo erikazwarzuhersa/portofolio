@@ -6,7 +6,7 @@
         <div class="hero-copy">
             <div class="eyebrow hero-eyebrow"><span class="status-dot"></span> {{ __('portfolio.hero.location') }}</div>
             <h1>Multimedia Creator <span>&amp; IT Support</span></h1>
-            <p>{{ __('portfolio.hero.intro') }}</p>
+            <!-- <p>{{ __('portfolio.hero.intro') }}</p> -->
             <div class="hero-actions">
                 <a class="button" href="{{ config('portfolio.whatsapp') }}">{{ __('portfolio.hero.chat') }} <span aria-hidden="true">↗</span></a>
                 <a class="button button-ghost" href="#karya">{{ __('portfolio.hero.work') }} <span aria-hidden="true">↓</span></a>
@@ -21,14 +21,14 @@
         <div class="about-copy">
             <p>{{ __('portfolio.about.body') }}</p>
             <div class="profile-facts">
-                <span><strong>{{ __('portfolio.about.years') }}</strong> {{ __('portfolio.about.experience') }}</span>
-                <span><strong>{{ __('portfolio.about.region') }}</strong> {{ __('portfolio.about.area') }}</span>
+                <!-- <span><strong>{{ __('portfolio.about.years') }}</strong> {{ __('portfolio.about.experience') }}</span>
+                <span><strong>{{ __('portfolio.about.region') }}</strong> {{ __('portfolio.about.area') }}</span> -->
             </div>
         </div>
     </section>
 
     <section class="section" id="layanan">
-        <div class="section-heading"><span class="eyebrow section-kicker">{{ __('portfolio.sections.services') }}</span><h2>{{ __('portfolio.nav.services') }}</h2><p>{{ __('portfolio.sections.services_desc') }}</p></div>
+        <div class="section-heading"><span class="eyebrow section-kicker">{{ __('portfolio.sections.services') }}</span><h2>{{ __('portfolio.nav.services') }}</h2></div>
         <div class="service-grid">
             @forelse ($layanan as $item)
                 <article class="service-card"><span class="card-number">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span><h3>{{ $item->localized('nama') }}</h3><p>{{ $item->localized('deskripsi') }}</p></article>
@@ -42,10 +42,10 @@
 
     @include('portfolio.work')
 
-    <section class="section" id="homelab">
+    <!-- <section class="section" id="homelab">
         <div class="section-heading"><span class="eyebrow section-kicker">{{ __('portfolio.sections.lab') }}</span><h2>Homelab</h2></div>
         <div class="surface-note">{{ __('portfolio.lab') }}</div>
-    </section>
+    </section> -->
 
     @if ($testimoni->isNotEmpty())
         <section class="section" id="testimoni">

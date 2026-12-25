@@ -46,8 +46,7 @@ section[id] { scroll-margin-top: 90px; }
 .header-inner, .header-actions, .brand, .main-nav, .footer-inner { display: flex; align-items: center; }
 .header-inner { min-height: 74px; justify-content: space-between; gap: 20px; }
 .brand { gap: 11px; flex-shrink: 0; }
-.brand-mark { display: grid; place-items: center; position: relative; width: 42px; height: 42px; border-radius: 12px; background: #245ed8; color: white; font-weight: 850; letter-spacing: -2px; font-size: 21px; padding-right: 3px; }
-.brand-mark span { position: absolute; right: 5px; bottom: 4px; color: #b5d0ff; }
+.brand-mark { display: block; width: 42px; height: 42px; flex-shrink: 0; }
 .brand-name { font-weight: 750; line-height: 1.15; letter-spacing: -.03em; }
 .brand-name small { display: block; color: var(--muted); font-size: 11px; font-weight: 550; letter-spacing: .09em; text-transform: uppercase; margin-top: 3px; }
 .main-nav, .header-actions { gap: 20px; }
